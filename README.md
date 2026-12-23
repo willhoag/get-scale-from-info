@@ -1,3 +1,13 @@
+## Project retired / unmaintained
+
+This project is no longer maintained. No further updates or security fixes are planned.
+
+The legacy build and test tools are no longer maintained here.
+
+For multi-axis scaling, use a DOMMatrix transform around the desired origin and test each axis independently.
+
+---
+
 # get-scale-from-info
 
 Calculate the size and position of scaling (uniformly or not) on multiple axis' from any point. This works well for any system that calculates from the top or left, like your browser's dom!
